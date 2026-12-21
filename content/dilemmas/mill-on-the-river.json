@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "mill-on-the-river",
+  "title": "The Mill on the River",
+  "subtitle": "The first factory inspectors, Lancashire, 1833",
+  "eraLabel": "The Industrial Revolution",
+  "eraId": "industrial-revolution",
+  "estimatedMinutes": 5,
+  "setting": "Manchester, October 1833. You are one of the first paid factory inspectors appointed under the Factory Act. Your district has forty textile mills, most running two shifts. The owners say the new rules will ruin them, and the children in the spinning rooms look younger than the law allows.",
+  "start": "first-mill",
+  "values": [
+    {
+      "id": "people",
+      "label": "People first",
+      "description": "You judge every rule by what it does to the most vulnerable person it touches."
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "description": "You think about what survives, what pays wages, and what a law costs in practice."
+    },
+    {
+      "id": "law",
+      "label": "Rule of law",
+      "description": "You want clear rules that apply to everyone the same way — and are seen to be enforced."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "first-mill",
+      "title": "The first mill",
+      "situation": "At a large spinning mill you count eleven children who look younger than nine. The owner says they are only 'helpers' and that their parents begged for the work. The register of ages the Act requires has never been kept.",
+      "choices": [
+        {
+          "id": "stop-the-machines",
+          "text": "Order the machines they work on to stop until you have seen birth records.",
+          "values": { "law": 2, "people": 1 },
+          "next": "records",
+          "response": "The spinning room falls silent. The owner sends for the parish clerk, and the children's mothers gather at the gate."
+        },
+        {
+          "id": "give-a-deadline",
+          "text": "Record every name, set a deadline to produce real records, and come back in a week.",
+          "values": { "enterprise": 2, "law": 1 },
+          "next": "deadline",
+          "response": "The owner agrees at once. Too quickly, you think, as you write down the children's names."
+        },
+        {
+          "id": "take-his-word",
+          "text": "Accept the owner's word and move on. There are forty mills and one of you.",
+          "values": { "enterprise": 2 },
+          "next": "lenient",
+          "response": "You are out of the gate in twenty minutes. The owner walks you to your horse and mentions his brother is a magistrate."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "No record at all",
+      "situation": "The parish clerk arrives with a ledger that has not been kept properly for years. The parents are frightened their children will lose their wages. The owner asks for a quiet word and offers to 'sort something out' for the parish poor fund.",
+      "choices": [
+        {
+          "id": "prosecute",
+          "text": "Take the case to the magistrates as an example. No exceptions, no quiet words.",
+          "values": { "law": 2, "people": 1 },
+          "next": null,
+          "response": "The case is reported in the Manchester papers by Friday. Three mills in the district write to their lawyers before you even reach the next street."
+        },
+        {
+          "id": "fortnight",
+          "text": "Give him a fortnight to produce registers and prove the ages — with prosecution if he does not.",
+          "values": { "people": 2, "law": 1 },
+          "next": null,
+          "response": "The children keep their wages for now, and the owner learns your name means a date. You return on the fourteenth day with a constable."
+        },
+        {
+          "id": "quiet-word",
+          "text": "Take the quiet word. A prosecution would cost the town wages it cannot spare.",
+          "values": { "enterprise": 3 },
+          "next": null,
+          "response": "Nothing goes in the report. The children work the same hours, and you suspect the owner has told his neighbours exactly how to handle you."
+        }
+      ]
+    },
+    {
+      "id": "deadline",
+      "title": "A neat register",
+      "situation": "A week later the register is neatly filled in — every child aged nine or over, every date written in the same careful clerk's hand. The owner says that if you stop the mill the children's parents lose a week's wages. The mothers are waiting outside to hear what you decide.",
+      "choices": [
+        {
+          "id": "check-parish",
+          "text": "Check every date against the parish register yourself before you leave the town.",
+          "values": { "law": 2, "people": 1 },
+          "next": null,
+          "response": "Two of the dates do not exist in the parish register. You give the owner until Monday to fix them and tell the mothers what you found."
+        },
+        {
+          "id": "shut-it-now",
+          "text": "Stop the machines now. A register written by one hand in one afternoon is not evidence.",
+          "values": { "law": 3 },
+          "next": null,
+          "response": "The mill goes quiet. The parents are angry and relieved in equal measure; the owner talks loudly about appealing to Parliament."
+        },
+        {
+          "id": "accept-it",
+          "text": "Accept the register. The children are employed, and that is what counts for now.",
+          "values": { "enterprise": 2, "people": 1 },
+          "next": null,
+          "response": "The wheels turn again. You note the two doubtful dates in your pocket book and promise yourself you will come back."
+        }
+      ]
+    },
+    {
+      "id": "lenient",
+      "title": "Word gets round",
+      "situation": "Three weeks later, word has spread: the new inspector accepts a plausible story. In a mill across the district, an eleven-year-old is now tending a moving belt, and the owner smiles when your name is mentioned.",
+      "choices": [
+        {
+          "id": "start-over",
+          "text": "Go back to the first mill and start again, strictly by the book.",
+          "values": { "law": 2, "people": 1 },
+          "next": null,
+          "response": "The first owner is furious at being made an example. The others take notice, and the word that spreads this time is less comfortable."
+        },
+        {
+          "id": "put-parents-first",
+          "text": "Tell the parents at the belt mill exactly what the Act says and help them put a written complaint before the magistrates.",
+          "values": { "people": 3 },
+          "next": null,
+          "response": "It is slower than a direct order, but the complaint is in the parents' own names — and the magistrates cannot ignore it."
+        },
+        {
+          "id": "lend-a-clerk",
+          "text": "Ask the mill owners to fund a shared clerk to bring every register in the district up to date.",
+          "values": { "enterprise": 2, "law": 1 },
+          "next": null,
+          "response": "The owners grumble but pay. Within a month every mill has a register — though you will still have to check what is written in them."
+        }
+      ]
+    }
+  ],
+  "history": {
+    "heading": "What the first factory inspectors faced",
+    "body": "The Factory Act of 1833 was the first British law to create a paid national factory inspectorate — initially just four inspectors and a small staff for the whole country. It banned children under nine from working in textile mills, limited children aged 9–13 to eight hours a day, and required them to attend school part-time. The inspectors' reports describe forged age certificates, poorly kept registers, and parents who depended on their children's wages. The Act covered textile mills only, and later Factory Acts gradually extended and tightened it.\n\nThis scenario is imagined; the mill, the clerk and the choices are not historical events. The conditions, the legal duties and the inspectors' difficulties are drawn from the Act and from parliamentary and archival records.",
+    "sources": [
+      {
+        "label": "UK Parliament — The 1833 Factory Act",
+        "kind": "reference",
+        "url": "https://www.parliament.uk/"
+      },
+      {
+        "label": "The National Archives (UK) — factory reform records",
+        "kind": "reference",
+        "url": "https://www.nationalarchives.gov.uk/"
+      }
+    ]
+  }
+}

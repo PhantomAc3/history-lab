@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "id": "ancient-river-valleys",
+  "title": "Ancient River Valleys",
+  "shortTitle": "Ancient River Valleys",
+  "period": "ancient",
+  "range": { "start": -3500, "end": -539 },
+  "summary": "From the first irrigated fields to the collapse of Bronze Age trade: cities, writing, law and empire in Mesopotamia, Egypt, the Indus valley and Shang China.",
+  "topics": [
+    {
+      "id": "mesopotamia",
+      "title": "Mesopotamia: Cities, Writing, Law",
+      "summary": "Irrigation, the first cities, cuneiform accounting and the law stele of Hammurabi.",
+      "tags": ["cities", "writing", "law"],
+      "readings": [
+        {
+          "id": "meso-rivers",
+          "title": "Rivers, silt and surplus",
+          "body": "The Tigris and Euphrates rise in the mountains of Anatolia and carry silt across a broad, flat plain. Their floods were less predictable than the Nile's, so farmers built canals, levees and reservoirs to spread water and drain fields.\n\nReliable irrigation produced **surplus grain**. A surplus let some people stop farming and become potters, priests, scribes, soldiers or merchants — the division of labour that made cities possible.\n\nBy around 3000 BCE, Uruk was among the largest settlements in the world. Population estimates vary widely (perhaps 40,000–50,000 at its height); no ancient census survives, so every figure is an approximation built from housing and rubbish deposits.",
+          "sources": [
+            {
+              "label": "British Museum — Mesopotamia collection",
+              "kind": "reference",
+              "url": "https://www.britishmuseum.org/",
+              "note": "Gallery and object notes used to check dates and terminology; text written for this app."
+            },
+            {
+              "label": "Met Museum — Heilbrunn Timeline of Art History",
+              "kind": "reference",
+              "url": "https://www.metmuseum.org/toah/",
+              "note": "Background on Uruk-period material culture."
+            }
+          ]
+        },
+        {
+          "id": "meso-writing",
+          "title": "Writing begins with accounting",
+          "body": "The earliest writing grew out of bookkeeping. From roughly 3500 BCE, temple officials used clay tokens and sealed clay envelopes to track grain, livestock and labour. By about 3200 BCE, signs were being pressed into tablets with a cut reed — **cuneiform**, meaning 'wedge-shaped'.\n\nEarly tablets are mostly lists: rations, herds, land, workers. Narrative and poetry come later. Scribal schools trained a small elite, and that elite kept a gatekeeping role in law, religion and administration for millennia.\n\nWriting did not appear because someone wanted literature. It appeared because a temple economy needed to remember who owed what.",
+          "sources": [
+            {
+              "label": "British Museum — early writing from Mesopotamia",
+              "kind": "reference",
+              "url": "https://www.britishmuseum.org/",
+              "note": "Object labels on proto-cuneiform tablets and token accounting."
+            }
+          ]
+        },
+        {
+          "id": "meso-law",
+          "title": "Law, kingship and Hammurabi",
+          "body": "Mesopotamian rulers presented themselves as chosen by the gods to keep order. The earliest surviving law collection is associated with Ur-Nammu of Ur (c. 2100 BCE). The most famous is the stele of **Hammurabi** of Babylon (c. 1754 BCE), carrying 282 case rulings in cuneiform.\n\nThe code is not a modern statute book. It mixes compensation, punishment and status: penalties differed by class, and many rules address property, contracts, loans, marriage and slavery. It records what elites wanted written down — not necessarily what every court did in practice.",
+          "sources": [
+            {
+              "label": "Louvre — Code of Hammurabi stele",
+              "kind": "reference",
+              "url": "https://www.louvre.fr/en",
+              "note": "Object description and date; wording original."
+            },
+            {
+              "label": "Met Museum — Heilbrunn Timeline",
+              "kind": "reference",
+              "url": "https://www.metmuseum.org/toah/",
+              "note": "Context on Mesopotamian kingship and law collections."
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-meso-irrigation",
+          "prompt": "Why was irrigation central to Mesopotamian cities?",
+          "answer": "It made farming reliable enough to produce a surplus, which supported non-farming specialists and dense settlement.",
+          "detail": "Canals, levees and drainage spread water across fields and limited flood damage. Surplus grain fed city populations and paid labour.",
+          "sources": [
+            { "label": "British Museum — Mesopotamia", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-meso-uruk",
+          "prompt": "What was Uruk, and roughly when did it peak?",
+          "answer": "A major Sumerian city in southern Mesopotamia, among the world's largest settlements by c. 3000 BCE.",
+          "detail": "Its size is estimated from architecture and refuse layers, not from written censuses.",
+          "sources": [
+            { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+          ]
+        },
+        {
+          "id": "c-meso-cuneiform",
+          "prompt": "What is cuneiform, and what was it first used for?",
+          "answer": "Wedge-shaped writing pressed into clay, first used for accounting and administration around 3200 BCE.",
+          "detail": "Tokens and sealed envelopes for grain and livestock came first; signs pressed with a reed followed.",
+          "sources": [
+            { "label": "British Museum — early writing", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-meso-hammurabi",
+          "prompt": "What is Hammurabi's Code, and when was it inscribed?",
+          "answer": "282 case rulings on a stele from Babylon, c. 1754 BCE, mixing compensation, punishment and class distinctions.",
+          "detail": "It is a royal monument as much as a working legal manual; earlier collections such as Ur-Nammu's survive too.",
+          "sources": [
+            { "label": "Louvre — Code of Hammurabi", "kind": "reference", "url": "https://www.louvre.fr/en" }
+          ]
+        },
+        {
+          "id": "c-meso-scribal",
+          "prompt": "Why did scribal schools matter politically?",
+          "answer": "Literacy was restricted to a small trained elite, who controlled administration, law and religious texts.",
+          "sources": [
+            { "label": "British Museum — Mesopotamia", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-meso-flood",
+          "prompt": "How did Tigris–Euphrates floods differ from the Nile's?",
+          "answer": "They were less predictable and more destructive, so farmers relied on canals, levees and drainage rather than one dependable annual flood.",
+          "sources": [
+            { "label": "British Museum — Mesopotamia", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-meso-1",
+          "type": "mcq",
+          "prompt": "Which activity drove the earliest cuneiform tablets?",
+          "options": ["Accounting for goods and labour", "Epic poetry", "Astronomical prediction", "International treaties"],
+          "answerIndex": 0,
+          "explanation": "The first tablets are administrative lists of rations, herds and workers.",
+          "cardId": "c-meso-cuneiform",
+          "sources": [
+            { "label": "British Museum — early writing", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "q-meso-2",
+          "type": "mcq",
+          "prompt": "Hammurabi's Code is best described as…",
+          "options": [
+            "A modern-style code applied equally to everyone",
+            "A collection of case rulings shaped by social class",
+            "A religious hymn",
+            "A trade treaty with Egypt"
+          ],
+          "answerIndex": 1,
+          "explanation": "Penalties varied by class, and the stele mixes compensation, punishment and procedure.",
+          "cardId": "c-meso-hammurabi"
+        },
+        {
+          "id": "q-meso-3",
+          "type": "short",
+          "prompt": "Name the writing system pressed into clay at Uruk.",
+          "acceptedAnswers": ["cuneiform"],
+          "cardId": "c-meso-cuneiform"
+        },
+        {
+          "id": "q-meso-4",
+          "type": "short",
+          "prompt": "Which city was among the world's largest around 3000 BCE?",
+          "acceptedAnswers": ["uruk"],
+          "cardId": "c-meso-uruk"
+        }
+      ]
+    },
+    {
+      "id": "egypt-nile",
+      "title": "Egypt and the Nile",
+      "summary": "A flood calendar, a unified state, the Giza pyramids and the long afterlife of hieroglyphs.",
+      "tags": ["state", "monuments", "writing"],
+      "readings": [
+        {
+          "id": "egypt-flood",
+          "title": "A calendar built on a flood",
+          "body": "Egypt's farming year turned on the Nile's annual flood, which usually arrived between June and September. The flood deposited fertile silt and refilled basins behind earthen banks; when the water receded, crops went in.\n\nThe year was divided into three seasons — inundation, emergence and harvest — and officials measured the flood height with nilometers to estimate the harvest and set tax assessments. A low flood meant hunger; an unusually high one could wreck canals and villages.\n\nThe Greek writer Herodotus later called Egypt 'the gift of the Nile'. The phrase stuck because the geography is hard to argue with: almost all settlement and agriculture squeezed into a narrow river valley and delta.",
+          "sources": [
+            { "label": "British Museum — ancient Egypt", "kind": "reference", "url": "https://www.britishmuseum.org/" },
+            { "label": "Met Museum — Egyptian Art", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+          ]
+        },
+        {
+          "id": "egypt-state",
+          "title": "Unification and the Old Kingdom",
+          "body": "Around 3100 BCE, Upper and Lower Egypt were brought under a single ruler, remembered in later king lists as Narmer or Menes. The date is conventional: it comes from archaeology and later chronologies, not from a contemporary newspaper.\n\nWriting appears at about the same time, and the state that used it was unusually centralised. Officials managed granaries, labour, taxes and long-distance trade. The pharaoh was presented as a divine guarantor of order.\n\nThe Old Kingdom (c. 2686–2181 BCE) produced the Giza pyramids. The Great Pyramid, built for Khufu around 2560 BCE, used roughly 2.3 million blocks. Excavations of workers' housing, bakeries and cemeteries point to organised Egyptian labour gangs — not the chattel-slave workforce of popular legend.",
+          "sources": [
+            { "label": "British Museum — early Egypt", "kind": "reference", "url": "https://www.britishmuseum.org/" },
+            { "label": "Harvard Giza Project", "kind": "reference", "url": "https://giza.fas.harvard.edu/", "note": "Excavation reports on the workers' settlement and cemeteries." }
+          ]
+        },
+        {
+          "id": "egypt-after",
+          "title": "Middle Kingdom to the Rosetta Stone",
+          "body": "After a period of fragmentation, the Middle Kingdom (c. 2055–1650 BCE) recentred government and literature. The New Kingdom (c. 1550–1069 BCE) expanded into Nubia and the Levant and left the monuments most familiar today — Thebes, Hatshepsut's terraced temple, Akhenaten's short-lived religious revolution, Ramesses II's building campaigns.\n\nEgyptian writing stayed in use for millennia, but knowledge of hieroglyphs faded after late antiquity. The breakthrough came from the **Rosetta Stone**, a decree of 196 BCE repeated in hieroglyphs, Demotic and Greek. Jean-François Champollion used it to announce a decipherment in 1822.",
+          "sources": [
+            { "label": "British Museum — Rosetta Stone", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-egypt-unification",
+          "prompt": "When and how was Egypt unified?",
+          "answer": "Around 3100 BCE, when Upper and Lower Egypt were brought under one ruler, later remembered as Narmer/Menes.",
+          "detail": "The date is conventional, reconstructed from archaeology and later king lists.",
+          "sources": [
+            { "label": "British Museum — early Egypt", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-egypt-pyramid",
+          "prompt": "What was the Great Pyramid, and when was it built?",
+          "answer": "The tomb of Khufu at Giza, built around 2560 BCE from roughly 2.3 million stone blocks.",
+          "sources": [
+            { "label": "Harvard Giza Project", "kind": "reference", "url": "https://giza.fas.harvard.edu/" }
+          ]
+        },
+        {
+          "id": "c-egypt-nile",
+          "prompt": "Why was the Nile flood so important?",
+          "answer": "It deposited fertile silt and set the farming calendar; basin irrigation depended on its annual timing and height.",
+          "sources": [
+            { "label": "British Museum — ancient Egypt", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-egypt-workers",
+          "prompt": "Who built the Giza pyramids?",
+          "answer": "Organised Egyptian labour gangs, housed and fed near the site; the evidence does not support a chattel-slave workforce.",
+          "detail": "Workers' housing, bakeries, tool workshops and cemeteries have all been excavated.",
+          "sources": [
+            { "label": "Harvard Giza Project", "kind": "reference", "url": "https://giza.fas.harvard.edu/" }
+          ]
+        },
+        {
+          "id": "c-egypt-rosetta",
+          "prompt": "Why is the Rosetta Stone important?",
+          "answer": "It repeated a decree in hieroglyphs, Demotic and Greek, giving Champollion the key to hieroglyphs in 1822.",
+          "sources": [
+            { "label": "British Museum — Rosetta Stone", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-egypt-1",
+          "type": "mcq",
+          "prompt": "The Great Pyramid at Giza was built for which king?",
+          "options": ["Khufu", "Ramesses II", "Hatshepsut", "Tutankhamun"],
+          "answerIndex": 0,
+          "cardId": "c-egypt-pyramid"
+        },
+        {
+          "id": "q-egypt-2",
+          "type": "short",
+          "prompt": "In which year did Champollion announce his decipherment of hieroglyphs?",
+          "acceptedAnswers": ["1822"],
+          "cardId": "c-egypt-rosetta"
+        },
+        {
+          "id": "q-egypt-3",
+          "type": "mcq",
+          "prompt": "Egyptian hieroglyphs were decoded with help from…",
+          "options": [
+            "The Rosetta Stone's trilingual decree",
+            "Cuneiform tax tablets",
+            "Linear B inventories",
+            "Roman maps of the Nile"
+          ],
+          "answerIndex": 0,
+          "cardId": "c-egypt-rosetta"
+        }
+      ]
+    },
+    {
+      "id": "indus-shang",
+      "title": "Indus Cities and Shang China",
+      "summary": "Planned streets and undeciphered signs in the Indus valley; bronze, divination and early writing in Shang China.",
+      "tags": ["cities", "archaeology", "writing"],
+      "readings": [
+        {
+          "id": "indus-cities",
+          "title": "Grid plans and covered drains",
+          "body": "Between about 2600 and 1900 BCE, cities such as Harappa and Mohenjo-daro were laid out on a grid, built from standardised baked bricks and served by covered drains running under the streets. Houses had wells and bathing areas; some neighbourhoods had large public buildings.\n\nAround 1,500 Indus settlements are known, spread across what is now Pakistan and north-west India. The **Indus script** survives on seals and small objects but remains undeciphered, so interpretations rely on archaeology rather than texts.\n\nThere is no clear evidence of monumental palaces or temples of the kind found in Mesopotamia or Egypt. That absence is real, but explaining it — egalitarian society? weak kingship? missing archaeology? — is a matter of debate.",
+          "sources": [
+            { "label": "Harappa.com — scholarly Indus archive", "kind": "reference", "url": "https://www.harappa.com/", "note": "Site reports and image archives." },
+            { "label": "UNESCO — Archaeological Ruins at Moenjodaro", "kind": "reference", "url": "https://whc.unesco.org/en/list/138/" }
+          ]
+        },
+        {
+          "id": "indus-trade",
+          "title": "Trade, seals and a slow decline",
+          "body": "Indus seals, carnelian beads and standardised weights turn up in Mesopotamia, where texts mention a land called **Meluhha** — widely, though not universally, identified with the Indus region. Lothal has been interpreted as a dockyard, a claim still argued over.\n\nAfter about 1900 BCE the cities emptied and the grid plans were abandoned. Explanations include a weakening monsoon, shifts in river courses, the collapse of long-distance trade and internal social change. Most archaeologists treat it as a combination rather than a single disaster.",
+          "sources": [
+            { "label": "Harappa.com — Indus trade", "kind": "reference", "url": "https://www.harappa.com/" }
+          ]
+        },
+        {
+          "id": "shang",
+          "title": "Shang China and oracle bones",
+          "body": "The Shang dynasty (c. 1600–1046 BCE) ruled from cities in the Yellow River valley, later from Anyang. Shang elites were buried with bronze ritual vessels, jades and weapons, and sometimes with human sacrifices — a practice the evidence makes hard to avoid.\n\nShang diviners heated turtle plastrons and ox scapulae until they cracked, then read the cracks as answers from ancestors and gods. Many bones were inscribed with the question and outcome. These **oracle bones**, recognised as ancient writing in 1899, preserve the earliest substantial body of Chinese text.\n\nThe Zhou overthrew the Shang around 1046 BCE and later justified rule through what became the Mandate of Heaven — a political idea recorded long after the events it explains.",
+          "sources": [
+            { "label": "British Museum — ancient China", "kind": "reference", "url": "https://www.britishmuseum.org/" },
+            { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-indus-plan",
+          "prompt": "What is distinctive about Indus city planning?",
+          "answer": "Grid-aligned streets, standardised baked bricks and extensive covered drainage at Harappa and Mohenjo-daro.",
+          "sources": [
+            { "label": "Harappa.com", "kind": "reference", "url": "https://www.harappa.com/" }
+          ]
+        },
+        {
+          "id": "c-indus-script",
+          "prompt": "Can the Indus script be read?",
+          "answer": "No — it remains undeciphered, so interpretations rest on archaeology, seals and trade goods.",
+          "sources": [
+            { "label": "Harappa.com", "kind": "reference", "url": "https://www.harappa.com/" }
+          ]
+        },
+        {
+          "id": "c-indus-decline",
+          "prompt": "What likely contributed to the decline of Indus cities after 1900 BCE?",
+          "answer": "A mix of monsoon weakening, river-course changes and the breakdown of long-distance trade; the balance is still debated.",
+          "sources": [
+            { "label": "Harappa.com", "kind": "reference", "url": "https://www.harappa.com/" }
+          ]
+        },
+        {
+          "id": "c-shang-oracle",
+          "prompt": "What are Shang oracle bones, and why do they matter?",
+          "answer": "Inscribed turtle plastrons and ox scapulae used for divination; they preserve the earliest substantial body of Chinese writing.",
+          "sources": [
+            { "label": "British Museum — ancient China", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+          ]
+        },
+        {
+          "id": "c-shang-bronze",
+          "prompt": "What was Shang bronze mainly used for?",
+          "answer": "Ritual vessels for ancestors and elites, cast with piece-moulds, as well as weapons and chariot fittings.",
+          "sources": [
+            { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-indus-1",
+          "type": "mcq",
+          "prompt": "Which feature is most characteristic of Indus cities?",
+          "options": ["Grid streets and covered drains", "Ziggurats", "Oracle bones", "Colosseums"],
+          "answerIndex": 0,
+          "cardId": "c-indus-plan"
+        },
+        {
+          "id": "q-indus-2",
+          "type": "short",
+          "prompt": "Name one of the two best-known Indus cities.",
+          "acceptedAnswers": ["harappa", "mohenjo-daro", "mohenjo daro"],
+          "cardId": "c-indus-plan"
+        },
+        {
+          "id": "q-shang-1",
+          "type": "mcq",
+          "prompt": "Oracle bones were used mainly for…",
+          "options": ["Divination", "Tax records", "Map-making", "Shipbuilding"],
+          "answerIndex": 0,
+          "cardId": "c-shang-oracle"
+        },
+        {
+          "id": "q-shang-2",
+          "type": "short",
+          "prompt": "Which dynasty ruled the Yellow River valley c. 1600–1046 BCE?",
+          "acceptedAnswers": ["shang"],
+          "cardId": "c-shang-oracle"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "i-meso-surplus",
+      "topicId": "mesopotamia",
+      "text": "Cities need a surplus before they need kings. Irrigation made farming predictable enough to feed people who never touched a field.",
+      "detail": "Canals, levees and drainage turned the unreliable Tigris–Euphrates into a dependable harvest — and that surplus supported priests, scribes, potters and rulers.",
+      "source": "Reading: Rivers, silt and surplus"
+    },
+    {
+      "id": "i-meso-writing-accounting",
+      "topicId": "mesopotamia",
+      "text": "Writing was invented to count grain, not to write poetry. The first cuneiform tablets are receipts.",
+      "detail": "Around 3200 BCE administrators pressed signs for rations, herds and labour into clay. Literature came centuries later.",
+      "source": "Reading: Writing begins with accounting"
+    },
+    {
+      "id": "i-meso-hammurabi-class",
+      "topicId": "mesopotamia",
+      "text": "Hammurabi’s Code was not a rulebook for equals. Its 282 rulings set different penalties for nobles, commoners and the enslaved.",
+      "detail": "The stele mixes compensation, punishment and class distinctions — a record of how one society actually judged, as much as an ideal.",
+      "source": "Reading: Law, kingship and Hammurabi"
+    },
+    {
+      "id": "i-egypt-flood-calendar",
+      "topicId": "egypt-nile",
+      "text": "Egypt’s calendar began with a flood. The Nile’s annual rise was regular enough to organise planting, taxes and the state itself.",
+      "detail": "Basin irrigation trapped the floodwater and its silt. The height of the flood foretold the size of the harvest.",
+      "source": "Reading: A calendar built on a flood"
+    },
+    {
+      "id": "i-egypt-pyramid-labour",
+      "topicId": "egypt-nile",
+      "text": "The pyramids were not built by a mass slave workforce. Worker villages show organised gangs, housed and fed near the site.",
+      "detail": "Graffiti, bakeries and rotation schedules point to a managed workforce of farmers and specialists.",
+      "source": "Reading: Unification and the Old Kingdom"
+    },
+    {
+      "id": "i-indus-undeciphered",
+      "topicId": "indus-shang",
+      "text": "The Indus script has never been deciphered. What we say about those cities comes from their bricks, drains and trade goods — not their words.",
+      "source": "Reading: Grid plans and covered drains"
+    },
+    {
+      "id": "i-indus-decline",
+      "topicId": "indus-shang",
+      "text": "Indus cities did not fall to invaders. Their decline looks more like climate stress, shifting rivers and fading trade — and the balance is still debated.",
+      "source": "Reading: Trade, seals and a slow decline"
+    },
+    {
+      "id": "i-shang-oracle-bones",
+      "topicId": "indus-shang",
+      "text": "Shang kings asked the future with fire and bone. The cracks in heated oracle bones — and the inscriptions beside them — are China’s earliest substantial writing.",
+      "source": "Reading: Shang China and oracle bones"
+    }
+  ],
+  "events": [
+    {
+      "id": "irrigation-surplus",
+      "title": "Irrigation farming spreads in southern Mesopotamia",
+      "year": -3500,
+      "dateLabel": "c. 3500 BCE",
+      "summary": "Canals and levees make grain surpluses reliable enough to support specialist workers and growing towns.",
+      "causes": [],
+      "certainty": "widely-accepted",
+      "sources": [
+        { "label": "British Museum — Mesopotamia", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+      ]
+    },
+    {
+      "id": "uruk-growth",
+      "title": "Uruk becomes a major city",
+      "year": -3200,
+      "dateLabel": "c. 3200 BCE",
+      "summary": "Uruk grows into one of the largest settlements in the world, with monumental architecture and specialised crafts.",
+      "causes": ["irrigation-surplus"],
+      "sources": [
+        { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+      ]
+    },
+    {
+      "id": "cuneiform",
+      "title": "Cuneiform writing appears at Uruk",
+      "year": -3200,
+      "dateLabel": "c. 3200 BCE",
+      "summary": "Accountants press wedge-shaped signs into clay to track rations, herds and labour — the beginning of a writing system used for three millennia.",
+      "causes": ["uruk-growth"],
+      "sources": [
+        { "label": "British Museum — early writing", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+      ]
+    },
+    {
+      "id": "egypt-unified",
+      "title": "Upper and Lower Egypt unified",
+      "year": -3100,
+      "dateLabel": "c. 3100 BCE",
+      "summary": "A single ruler controls the Nile valley and delta, and a centralised bureaucracy begins to manage grain, labour and taxes.",
+      "causes": [],
+      "sources": [
+        { "label": "British Museum — early Egypt", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+      ]
+    },
+    {
+      "id": "indus-cities",
+      "title": "Harappa and Mohenjo-daro are laid out",
+      "year": -2600,
+      "dateLabel": "c. 2600 BCE",
+      "summary": "Planned streets, standard bricks and covered drains appear across the Indus valley; the script remains undeciphered.",
+      "causes": [],
+      "sources": [
+        { "label": "Harappa.com", "kind": "reference", "url": "https://www.harappa.com/" }
+      ]
+    },
+    {
+      "id": "giza",
+      "title": "The Great Pyramid is built at Giza",
+      "year": -2560,
+      "dateLabel": "c. 2560 BCE",
+      "summary": "Khufu's tomb rises from about 2.3 million blocks, built by organised Egyptian labour gangs housed near the site.",
+      "causes": ["egypt-unified"],
+      "sources": [
+        { "label": "Harvard Giza Project", "kind": "reference", "url": "https://giza.fas.harvard.edu/" }
+      ]
+    },
+    {
+      "id": "akkad",
+      "title": "Sargon of Akkad builds a territorial empire",
+      "year": -2334,
+      "dateLabel": "c. 2334 BCE",
+      "summary": "Akkad unites Mesopotamian city-states under one ruler, creating a model of empire that later kings imitate.",
+      "causes": ["uruk-growth"],
+      "sources": [
+        { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+      ]
+    },
+    {
+      "id": "ur-nammu",
+      "title": "Ur-Nammu issues a law collection",
+      "year": -2100,
+      "dateLabel": "c. 2100 BCE",
+      "summary": "The earliest surviving Mesopotamian law collection sets compensation and penalties, framed as royal protection of the weak.",
+      "causes": ["cuneiform"],
+      "sources": [
+        { "label": "Met Museum — Heilbrunn Timeline", "kind": "reference", "url": "https://www.metmuseum.org/toah/" }
+      ]
+    },
+    {
+      "id": "hammurabi",
+      "title": "Hammurabi's Code is inscribed",
+      "year": -1754,
+      "dateLabel": "c. 1754 BCE",
+      "summary": "Babylon's king publishes 282 case rulings on a stele, mixing compensation, punishment and class distinctions.",
+      "causes": ["ur-nammu"],
+      "sources": [
+        { "label": "Louvre — Code of Hammurabi", "kind": "reference", "url": "https://www.louvre.fr/en" }
+      ]
+    },
+    {
+      "id": "shang",
+      "title": "The Shang dynasty rises in the Yellow River valley",
+      "year": -1600,
+      "dateLabel": "c. 1600 BCE",
+      "summary": "Bronze-casting city-states consolidate under Shang kings, whose divination bones carry the earliest substantial Chinese writing.",
+      "causes": [],
+      "sources": [
+        { "label": "British Museum — ancient China", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+      ]
+    },
+    {
+      "id": "bronze-collapse",
+      "title": "Late Bronze Age trade systems collapse",
+      "year": -1177,
+      "dateLabel": "c. 1200–1150 BCE",
+      "summary": "Palace economies from Mycenae to Ugarit break down within a few generations. Drought, migration, warfare and the fragility of interdependent trade are all proposed causes — no single explanation has won.",
+      "causes": [],
+      "certainty": "debated",
+      "sources": [
+        { "label": "British Museum — Bronze Age Mediterranean", "kind": "reference", "url": "https://www.britishmuseum.org/" }
+      ]
+    }
+  ]
+}

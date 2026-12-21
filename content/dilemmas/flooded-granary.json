@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "flooded-granary",
+  "title": "The Flooded Granary",
+  "subtitle": "A grain steward's shortage in early Mesopotamia",
+  "eraLabel": "Ancient River Valleys",
+  "eraId": "ancient-river-valleys",
+  "estimatedMinutes": 4,
+  "setting": "Uruk, southern Mesopotamia, c. 2900 BCE. You are the temple's grain steward. A late, heavy flood has ruined a third of the barley drying on the temple floor. The storehouse holds less than the ledgers promise, the canal workers have not been paid, and the governor's festival is in three days.",
+  "start": "shortfall",
+  "values": [
+    {
+      "id": "order",
+      "label": "Order",
+      "description": "You reach for rules, records and institutions to hold things together when people are frightened."
+    },
+    {
+      "id": "fairness",
+      "label": "Fairness",
+      "description": "You ask who is carrying the cost of a decision, and whether they were ever asked."
+    },
+    {
+      "id": "pragmatism",
+      "label": "Pragmatism",
+      "description": "You do what keeps the city standing today and argue about principle once the harvest is in."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "shortfall",
+      "title": "The shortfall",
+      "situation": "The barley that survived is counted twice and the numbers still do not meet. Outside the storehouse door, the canal workers wait for the rations they were promised. The governor's steward is waiting too — for the festival's share.",
+      "choices": [
+        {
+          "id": "pay-workers",
+          "text": "Pay the canal workers first. The festival can serve smaller loaves.",
+          "values": { "fairness": 2, "pragmatism": 1 },
+          "next": "workers",
+          "response": "The workers eat, and work on the new canal resumes before the next flood. The governor's steward notices the storehouse door standing open."
+        },
+        {
+          "id": "open-by-ledger",
+          "text": "Open the storehouse by the ledger: registered claims paid strictly in order.",
+          "values": { "order": 2, "pragmatism": 1 },
+          "next": "ledger",
+          "response": "The queue moves slowly, but it moves. Two names near the end of the tablet have no one left to collect for them."
+        },
+        {
+          "id": "save-festival",
+          "text": "Quietly move the shortfall onto the temple's own accounts and let the festival go ahead.",
+          "values": { "order": 1, "pragmatism": 2 },
+          "next": "festival",
+          "response": "The streets are full and the temple looks generous. In the fields, the unpaid dredgers are talking about leaving for another city."
+        }
+      ]
+    },
+    {
+      "id": "workers",
+      "title": "The workers stay",
+      "situation": "With the workers fed, the canal is cleared in time for the planting rains. A crowd gathers at the temple gate, wanting to know why the workers were paid before the city's feast.",
+      "choices": [
+        {
+          "id": "read-the-accounts",
+          "text": "Read the accounts aloud: every jar counted, every payment recorded in front of witnesses.",
+          "values": { "order": 2, "fairness": 1 },
+          "next": null,
+          "response": "Some grumble at the numbers. But the scribes write your name beside the total, and the crowd goes home trusting the count if not the steward."
+        },
+        {
+          "id": "share-next-harvest",
+          "text": "Promise the workers a share of the next harvest if they finish the canal before the rains.",
+          "values": { "pragmatism": 2, "fairness": 1 },
+          "next": null,
+          "response": "The canal is finished early. The promise is sealed on a clay tablet, which means someone will one day have to honour it."
+        },
+        {
+          "id": "bless-the-storehouse",
+          "text": "Tell the city the storehouse was blessed. The shortfall is the gods' business.",
+          "values": { "pragmatism": 2, "order": 1 },
+          "next": null,
+          "response": "The city sleeps easier tonight. So does the governor. The dredgers remember who fed them, and who did not."
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "The gap in the tablet",
+      "situation": "Most claims are paid and the storehouse is calm. But one line of the ledger is empty: a household that sold its seed grain to survive the flood has no claim, because it never held a temple tablet. Planting season is close.",
+      "choices": [
+        {
+          "id": "amend-the-tablet",
+          "text": "Amend the tablet in the temple's name: a seed loan for that household before anything else.",
+          "values": { "fairness": 2, "order": 1 },
+          "next": null,
+          "response": "The scribe presses a new line into the clay. It is a small line, but the household plants."
+        },
+        {
+          "id": "tablet-decides",
+          "text": "The tablet is the tablet. If everyone with a hard luck story got barley, the storehouse would be empty.",
+          "values": { "order": 3 },
+          "next": null,
+          "response": "The queue closes on time and the ledger balances. That season one field lies fallow, and the temple's share of it with it."
+        },
+        {
+          "id": "lend-from-share",
+          "text": "Lend the seed from your own household's ration, quietly, and ask for it back at harvest.",
+          "values": { "pragmatism": 2, "fairness": 1 },
+          "next": null,
+          "response": "No tablet records it. The household plants, and the steward's own family eats a little less until the harvest."
+        }
+      ]
+    },
+    {
+      "id": "festival",
+      "title": "The festival goes ahead",
+      "situation": "The governor's festival fills the streets, and the temple's granary stands open behind it. The dredgers who kept the canal clear have received nothing but a blessing.",
+      "choices": [
+        {
+          "id": "seal-a-promise",
+          "text": "Promise double rations after the next harvest, sealed in writing with the temple's mark.",
+          "values": { "pragmatism": 2, "order": 1 },
+          "next": null,
+          "response": "A sealed promise is worth something in Uruk. The dredgers stay, and the debt waits in the storehouse."
+        },
+        {
+          "id": "tell-the-governor",
+          "text": "Tell the governor the truth in front of his guests and ask him to open his own granary.",
+          "values": { "fairness": 2, "order": 1 },
+          "next": null,
+          "response": "The governor's face darkens. He releases a portion from his own stores, and you are not invited back to the next feast."
+        },
+        {
+          "id": "pay-from-temple",
+          "text": "Pay the dredgers from the temple's reserves tonight, and face the scribes in the morning.",
+          "values": { "fairness": 1, "pragmatism": 2, "order": 1 },
+          "next": null,
+          "response": "The debt is real and so is the dredgers' loyalty. The scribes will remember the missing jars, and so will you."
+        }
+      ]
+    }
+  ],
+  "history": {
+    "heading": "What we actually know about the granary",
+    "body": "Large temple and palace households stood at the centre of early Mesopotamian cities. They stored barley, oil and cloth, paid rations to labour gangs, and recorded everything on clay tablets. Ration tablets from Uruk and other Sumerian cities list grain issued to workers in jars and bundles, and flooding and silting were constant concerns for canal agriculture.\n\nWhat the tablets do not show is how a single shortage was negotiated. Surviving records are mostly routine administration, so the scene above is imagined — but the stakes (rations, irrigation labour, sacred festivals and the scribe's ledger) are drawn from the kinds of transactions the tablets record.",
+    "sources": [
+      {
+        "label": "British Museum — Mesopotamia collection",
+        "kind": "reference",
+        "url": "https://www.britishmuseum.org/"
+      },
+      {
+        "label": "Met Museum — Heilbrunn Timeline: Mesopotamia",
+        "kind": "reference",
+        "url": "https://www.metmuseum.org/toah/"
+      }
+    ]
+  }
+}

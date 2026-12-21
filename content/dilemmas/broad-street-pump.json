@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "broad-street-pump",
+  "title": "The Pump on Broad Street",
+  "subtitle": "Cholera in Soho, London, September 1854",
+  "eraLabel": "The Industrial Revolution",
+  "eraId": "industrial-revolution",
+  "estimatedMinutes": 5,
+  "setting": "Soho, London, September 1854. Cholera has killed more than five hundred people in a few weeks. Dr John Snow is convinced the Broad Street water pump is the source, but the accepted theory says the disease travels in bad air — and the pump's water looks perfectly clear.",
+  "start": "the-pump",
+  "values": [
+    {
+      "id": "evidence",
+      "label": "Evidence",
+      "description": "You follow what the patterns in front of you show, even when it contradicts what everyone already believes."
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "description": "You act first on what protects the people whose lives are at risk right now."
+    },
+    {
+      "id": "prudence",
+      "label": "Prudence",
+      "description": "You weigh cost, procedure and what the ratepayers and the law will accept."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "the-pump",
+      "title": "The pump",
+      "situation": "Dr Snow has shown you his evidence: deaths cluster around the Broad Street pump, and few who drank its water have escaped. But he has no proof of how the water carries the disease, the water company denies everything, and the vestry answers to ratepayers who dislike hasty spending.",
+      "choices": [
+        {
+          "id": "remove-the-handle",
+          "text": "Order the pump handle taken off today.",
+          "values": { "community": 2, "evidence": 1 },
+          "next": "aftermath",
+          "response": "The handle comes away in a few minutes. It is the cheapest, fastest and most alarming thing the vestry has ever done."
+        },
+        {
+          "id": "survey-first",
+          "text": "Send a delegation to survey the pump, the sewer and the nearby wells before acting.",
+          "values": { "prudence": 2, "evidence": 1 },
+          "next": "survey",
+          "response": "The survey will take three days. In three days, more people will die."
+        },
+        {
+          "id": "wait-for-autumn",
+          "text": "Thank Dr Snow and wait for the weather to turn. Cholera always fades in autumn.",
+          "values": { "prudence": 2 },
+          "next": "autumn",
+          "response": "The vestry moves to its next item. Snow leaves his papers on the table, and you notice he does not look surprised."
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "title": "After the handle comes off",
+      "situation": "New cases begin to thin within days. Snow argues the evidence is now clear. Meanwhile a ratepayer complains his family's water has been cut off without the vestry's authority, and the water company threatens to sue.",
+      "choices": [
+        {
+          "id": "publish-and-petition",
+          "text": "Publish Snow's evidence and ask Parliament to give local boards clear powers over water.",
+          "values": { "evidence": 2, "community": 1 },
+          "next": null,
+          "response": "The pamphlet is thin and the evidence is not yet watertight. But the argument has moved from the pump to the statute book."
+        },
+        {
+          "id": "restore-and-quiet",
+          "text": "Restore the handle once the outbreak is over and say nothing about the cause.",
+          "values": { "prudence": 2, "community": 1 },
+          "next": null,
+          "response": "The street is calm and the company is satisfied. The next outbreak, whenever it comes, will find the vestry no wiser."
+        },
+        {
+          "id": "house-by-house",
+          "text": "Keep the pump shut and fund a house-by-house inquiry into where every case drew its water.",
+          "values": { "evidence": 3 },
+          "next": null,
+          "response": "The inquiry takes weeks and confirms what the map already suggested. It is the kind of record a future board will be able to use."
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "title": "Three days later",
+      "situation": "The survey finds that most victims drew water from the Broad Street pump — but the water looks perfectly clear, and two households on the same street were untouched. The delegation wants more time to explain them.",
+      "choices": [
+        {
+          "id": "act-now",
+          "text": "Stop stalling: remove the handle now and apologise to the families for the delay.",
+          "values": { "community": 3 },
+          "next": null,
+          "response": "The handle comes off on the third day. The two untouched households later turn out to have drunk from elsewhere."
+        },
+        {
+          "id": "finish-the-survey",
+          "text": "Finish the house-by-house survey before you act. A wrong move now could cost more lives later.",
+          "values": { "evidence": 2, "prudence": 1 },
+          "next": null,
+          "response": "The survey names the pump beyond reasonable doubt. By the time the vestry orders the handle removed, the outbreak is already slowing."
+        },
+        {
+          "id": "ask-the-company",
+          "text": "Ask the water company to close the pump voluntarily, so the decision is theirs.",
+          "values": { "prudence": 2, "community": 1 },
+          "next": null,
+          "response": "The company declines to act without an order. The delay is noted in the minutes, and you wonder who will read them."
+        }
+      ]
+    },
+    {
+      "id": "autumn",
+      "title": "The weather turns",
+      "situation": "The outbreak fades by late September, as cholera usually does. But the deaths keep their shape around one pump, and the vestry's own clerk asks whether the board should look again before the next outbreak arrives.",
+      "choices": [
+        {
+          "id": "reopen-the-question",
+          "text": "Reopen the question: read Snow's evidence properly and test the well water.",
+          "values": { "evidence": 2, "prudence": 1 },
+          "next": null,
+          "response": "The board is not grateful, but a small committee is formed. It is a beginning, three months later than it could have been."
+        },
+        {
+          "id": "leave-it",
+          "text": "The crisis is over. The board's business is keeping rates low until the next crisis.",
+          "values": { "prudence": 3 },
+          "next": null,
+          "response": "The minutes record that Dr Snow's representations were received. Nothing else is recorded, and nothing changes."
+        },
+        {
+          "id": "help-the-families",
+          "text": "Vote relief for the widows and orphans of Broad Street before anything else.",
+          "values": { "community": 3 },
+          "next": null,
+          "response": "The relief is voted through within the week. Whether the pump is safe is a question left for another day."
+        }
+      ]
+    }
+  ],
+  "history": {
+    "heading": "What actually happened on Broad Street",
+    "body": "Between late August and early September 1854, cholera killed more than five hundred people in the Soho district around Broad Street. John Snow investigated the outbreak house by house and presented his evidence to the parish Board of Guardians. On 8 September the pump handle was removed on the board's order — though the outbreak had already begun to decline. Snow's water-borne theory was still disputed for years; the 1854–55 epidemic in England and Wales (over 10,000 deaths) and later sanitary reform gave his approach a lasting influence.\n\nThis scenario is imagined, and your role is fictional. The setting, the pump handle, the dates and the dispute over Snow's evidence are drawn from the historical record.",
+    "sources": [
+      {
+        "label": "Science Museum — John Snow and cholera",
+        "kind": "reference",
+        "url": "https://www.sciencemuseum.org.uk/"
+      },
+      {
+        "label": "UK Parliament — public health reform",
+        "kind": "reference",
+        "url": "https://www.parliament.uk/"
+      }
+    ]
+  }
+}

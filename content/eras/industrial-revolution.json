@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "id": "industrial-revolution",
+  "title": "The Industrial Revolution",
+  "shortTitle": "Industrial Revolution",
+  "period": "modern",
+  "range": { "start": 1709, "end": 1900 },
+  "summary": "How coal, cotton, steam and railways remade Britain between the 18th and 19th centuries — and the social costs and reforms that came with them.",
+  "topics": [
+    {
+      "id": "why-britain",
+      "title": "Why Britain First?",
+      "summary": "Coal, capital, empire, enclosure and a culture of practical invention.",
+      "tags": ["causes", "economy", "empire"],
+      "readings": [
+        {
+          "id": "ind-coal-capital",
+          "title": "Coal, capital and colonies",
+          "body": "Britain had unusually accessible coal and iron, a developed financial sector, canals and a large internal market. It also had relatively high wages and cheap energy — a combination that made labour-saving machinery worth buying. The economic historian Robert Allen calls this the 'high-wage, cheap-energy' explanation.\n\nEmpire mattered too, and not innocently. Colonial markets absorbed British goods, and cotton — the industry at the centre of early industrialisation — depended on plantations worked by enslaved people. Profits, shipping, insurance and raw materials were entangled with slavery and imperial power. Industrialisation was not a purely technical story.\n\nNo single factor explains it. Coal without markets, or capital without coal, would not have produced the same result.",
+          "sources": [
+            { "label": "British Library — Industrial Revolution collection", "kind": "reference", "url": "https://www.bl.uk/", "note": "Overview essays and contemporary prints; wording original." },
+            { "label": "National Archives (UK) — Victorian Britain", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        },
+        {
+          "id": "ind-enclosure",
+          "title": "Enclosure and the countryside",
+          "body": "Parliamentary enclosure consolidated open fields and common land into private farms. Alongside crop rotation, fodder crops and selective breeding, it raised agricultural output — unevenly, and over more than a century.\n\nEnclosure also reduced the number of independent smallholders and labourers with secure access to land. Rural population growth and enclosure together helped push people toward towns, though historians disagree about how much enclosure alone displaced them.\n\nThe countryside did not simply 'empty'. It became more productive and more unequal, and it supplied the growing cities with food and workers.",
+          "sources": [
+            { "label": "Historic England — agricultural landscapes", "kind": "reference", "url": "https://www.historicengland.org.uk/" },
+            { "label": "National Archives (UK) — enclosure records", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        },
+        {
+          "id": "ind-craftsmen",
+          "title": "Craftsmen, patents and practical science",
+          "body": "Most early industrial innovations came from skilled artisans and engineers — millwrights, clockmakers, instrument makers — rather than from universities. The patent system gave them a way to claim and sell their ideas.\n\nScience mattered at the edges: pneumatic chemistry, mechanics and mineralogy informed inventors and entrepreneurs, and provincial societies brought them together. But the characteristic method was tinkering, measuring and copying, followed by legal fights over priority.\n\nThis is why 'the Industrial Revolution' is a misleadingly grand name for thousands of small, local experiments.",
+          "sources": [
+            { "label": "Science Museum (London) — industrial collections", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-ind-why-coal",
+          "prompt": "Why was coal important to Britain's industrialisation?",
+          "answer": "It was cheap and close to markets, powering engines, smelting and heating; high wages made labour-saving machines worthwhile.",
+          "sources": [
+            { "label": "British Library — Industrial Revolution", "kind": "reference", "url": "https://www.bl.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-enclosure",
+          "prompt": "How did enclosure contribute to industrialisation?",
+          "answer": "It consolidated land and raised output while reducing secure access to land for smallholders, helping create a mobile labour force — gradually and unevenly.",
+          "sources": [
+            { "label": "National Archives (UK)", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-empire",
+          "prompt": "How did empire and slavery connect to industrialisation?",
+          "answer": "Colonial markets, cotton and capital fed British industry; supply chains and profits were entangled with slavery and imperial trade.",
+          "sources": [
+            { "label": "British Library — Industrial Revolution", "kind": "reference", "url": "https://www.bl.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-craftsmen",
+          "prompt": "Were early industrial innovations mainly the work of scientists?",
+          "answer": "Mostly not — skilled artisans and engineers produced incremental, practical improvements, protected by patents.",
+          "sources": [
+            { "label": "Science Museum — industrial collections", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-ind-1",
+          "type": "mcq",
+          "prompt": "Which combination best explains why Britain industrialised first?",
+          "options": [
+            "Cheap coal, relatively high wages, capital and overseas markets",
+            "Vast gold mines and a state-owned factory system",
+            "A single inventor working alone",
+            "A ban on all foreign trade"
+          ],
+          "answerIndex": 0,
+          "explanation": "Allen's 'high-wage, cheap-energy' argument fits the coal, capital and market picture.",
+          "cardId": "c-ind-why-coal"
+        },
+        {
+          "id": "q-ind-2",
+          "type": "short",
+          "prompt": "What process consolidated open fields into larger private farms?",
+          "acceptedAnswers": ["enclosure", "parliamentary enclosure"],
+          "cardId": "c-ind-enclosure"
+        }
+      ]
+    },
+    {
+      "id": "steam-and-factories",
+      "title": "Steam, Cotton and the Factory",
+      "summary": "Spinning machines, Watt's condenser, factory discipline and the first labour laws.",
+      "tags": ["technology", "labour", "reform"],
+      "readings": [
+        {
+          "id": "ind-cotton-machines",
+          "title": "Machines that spun",
+          "body": "Cotton was the first industry transformed. James Hargreaves' **spinning jenny** (c. 1764) let one worker spin several threads at once. Richard Arkwright's water frame (1769) used rollers and water power to produce stronger yarn. Samuel Crompton's mule (1779) combined both approaches.\n\nEdmund Cartwright patented a power loom in 1785. Weaving moved from cottages into mills, where owners controlled hours, lighting and pace. Output rose sharply and cotton cloth became cheap enough for mass markets.\n\nFactory work also meant long hours, dangerous machinery and child labour. Pauper children were apprenticed to mills far from home; adult workers organised, petitioned and sometimes struck.",
+          "sources": [
+            { "label": "Science Museum — cotton industry", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" },
+            { "label": "National Archives (UK) — factory records", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        },
+        {
+          "id": "ind-watt",
+          "title": "Steam power, from pumps to factories",
+          "body": "Thomas Newcomen's atmospheric engine (1712) drained mines by condensing steam under a piston. It worked, but it wasted enormous amounts of coal heating and cooling the cylinder.\n\nJames Watt's **separate condenser**, patented in 1769, kept the cylinder hot while condensing steam elsewhere. With Matthew Boulton he built engines that could drive machinery, not just pumps. Better iron cylinders and precision boring made the engines practical.\n\nSteam freed factories from water wheels and made railways possible. It also locked industrial growth to coal: more power meant more mines, more smoke and more carbon in the air.",
+          "sources": [
+            { "label": "Science Museum — steam power", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "ind-reform",
+          "title": "Factory Acts and the limits of reform",
+          "body": "Parliament investigated conditions in textile mills and passed the **Factory Act of 1833**: no children under 9 in textile mills, a maximum of eight hours a day for ages 9–13, and paid inspectors to enforce the rules. The Mines Act followed in 1842, and the Ten Hours Act in 1847.\n\nEnforcement was patchy and the laws covered only some industries. Reformers disagreed about whether to ban child labour outright or to regulate it gradually; workers wanted shorter hours and the vote.\n\nWhether industrialisation raised living standards is still argued. Average incomes rose, but early urban mortality was high, wages varied by region and trade, and many families experienced the first decades as deterioration rather than progress.",
+          "sources": [
+            { "label": "Parliament (UK) — 1833 Factory Act", "kind": "reference", "url": "https://www.parliament.uk/" },
+            { "label": "National Archives (UK) — factory reform", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-ind-jenny",
+          "prompt": "What did the spinning jenny do?",
+          "answer": "It spun several threads at once, multiplying a single worker's output; James Hargreaves built it around 1764.",
+          "sources": [
+            { "label": "Science Museum — cotton industry", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-watt",
+          "prompt": "What was Watt's key improvement to the steam engine?",
+          "answer": "A separate condenser, which avoided repeatedly heating and cooling the cylinder and greatly improved efficiency; patented in 1769.",
+          "sources": [
+            { "label": "Science Museum — steam power", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-factoryact",
+          "prompt": "What did the Factory Act of 1833 do?",
+          "answer": "Banned children under 9 from textile mills, limited 9–13 year olds to eight hours a day and created paid factory inspectors.",
+          "sources": [
+            { "label": "Parliament (UK) — 1833 Factory Act", "kind": "reference", "url": "https://www.parliament.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-standards",
+          "prompt": "Why do historians disagree about whether industrialisation raised living standards?",
+          "answer": "Wage data, prices, mortality and regional variation give conflicting pictures, and gains were uneven and slow for many workers.",
+          "sources": [
+            { "label": "National Archives (UK)", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-ind-3",
+          "type": "mcq",
+          "prompt": "Watt's separate condenser improved…",
+          "options": ["The efficiency of steam engines", "The speed of power looms", "The quality of raw cotton", "Canal boat design"],
+          "answerIndex": 0,
+          "cardId": "c-ind-watt"
+        },
+        {
+          "id": "q-ind-4",
+          "type": "short",
+          "prompt": "Which 1833 law limited child labour in textile mills?",
+          "acceptedAnswers": ["factory act", "the factory act", "factory act 1833", "1833 factory act"],
+          "cardId": "c-ind-factoryact"
+        },
+        {
+          "id": "q-ind-5",
+          "type": "mcq",
+          "prompt": "Who patented a power loom in 1785?",
+          "options": ["Edmund Cartwright", "James Watt", "Richard Arkwright", "George Stephenson"],
+          "answerIndex": 0,
+          "cardId": "c-ind-jenny"
+        }
+      ]
+    },
+    {
+      "id": "railways-cities-reform",
+      "title": "Railways, Cities and Public Health",
+      "summary": "Steam transport, explosive urban growth, cholera and the birth of sanitary reform.",
+      "tags": ["transport", "cities", "public-health"],
+      "readings": [
+        {
+          "id": "ind-railways",
+          "title": "The railway age",
+          "body": "The Stockton–Darlington line opened in 1825, but the **Liverpool–Manchester Railway** of 1830 is usually treated as the turning point: it carried passengers and freight between two major cities using steam locomotives, including Robert Stephenson's Rocket.\n\nRailways cut journey times and freight costs, linked ports to inland factories and created a national market. Gauge chaos was resolved only gradually by the standard gauge. The telegraph ran beside the tracks, and commuter suburbs grew around stations.\n\nThe social effects were mixed. Travel and news became faster and cheaper, while railway building displaced communities and speculation produced crashes and bankruptcies.",
+          "sources": [
+            { "label": "National Railway Museum", "kind": "reference", "url": "https://www.railwaymuseum.org.uk/" },
+            { "label": "Historic England — railway heritage", "kind": "reference", "url": "https://www.historicengland.org.uk/" }
+          ]
+        },
+        {
+          "id": "ind-urban-health",
+          "title": "Cholera, drains and the sanitary idea",
+          "body": "Industrial towns grew faster than their water supplies and sewers. Overcrowded courts and cellar dwellings shared pumps and privies, and contamination spread through water.\n\nCholera arrived in Britain in 1831–32 and returned in 1848–49. Most doctors blamed 'miasma' — foul air — but **John Snow** mapped the 1854 Broad Street outbreak in London and argued that the pump water carried the disease. His work became a founding case in epidemiology.\n\nEdwin Chadwick's 1842 report on sanitary conditions pushed Parliament toward action. The **Public Health Act of 1848** created a central health board and allowed local boards to manage water, sewers, streets and nuisances — permissive, not compulsory. After the 'Great Stink' of 1858, London finally built Bazalgette's intercepting sewers.",
+          "sources": [
+            { "label": "UK Parliament — public health reform", "kind": "reference", "url": "https://www.parliament.uk/" },
+            { "label": "Science Museum — John Snow", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "ind-second-ir",
+          "title": "Steel, electricity and a second wave",
+          "body": "The **Bessemer process** (1856) blew air through molten iron to burn out impurities, making steel cheap enough for rails, ships, bridges and buildings. Open-hearth furnaces and new alloys followed.\n\nElectric lighting, chemicals, telephones and internal combustion appeared in the later 19th century, alongside joint-stock companies and large-scale finance. Germany and the United States began to outpace Britain in several new industries.\n\nThe Great Exhibition of 1851, held in the Crystal Palace in London, displayed machinery and goods from around the world — self-confident, competitive and imperial in equal measure.",
+          "sources": [
+            { "label": "Science Museum — steel and electricity", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" },
+            { "label": "Victoria and Albert Museum — Great Exhibition", "kind": "reference", "url": "https://www.vam.ac.uk/" }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "c-ind-railway",
+          "prompt": "Why is the Liverpool–Manchester Railway (1830) a turning point?",
+          "answer": "It was the first inter-city railway to rely on steam locomotives for both freight and passengers, proving railways could be a general transport system.",
+          "sources": [
+            { "label": "National Railway Museum", "kind": "reference", "url": "https://www.railwaymuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-cholera",
+          "prompt": "How did John Snow investigate the 1854 cholera outbreak?",
+          "answer": "He mapped cases around the Broad Street pump and argued that water, not bad air, carried cholera — a founding moment in epidemiology.",
+          "sources": [
+            { "label": "Science Museum — John Snow", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-publichealth",
+          "prompt": "What did the Public Health Act of 1848 achieve?",
+          "answer": "It created a central health board and allowed — but did not require — local boards to manage water, sewers, streets and nuisances.",
+          "sources": [
+            { "label": "UK Parliament — public health", "kind": "reference", "url": "https://www.parliament.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-bessemer",
+          "prompt": "What did the Bessemer process change?",
+          "answer": "It made steel cheap enough for rails, ships and construction, enabling the 'second industrial revolution'.",
+          "sources": [
+            { "label": "Science Museum — steel", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+          ]
+        },
+        {
+          "id": "c-ind-exhibition",
+          "prompt": "What was the Great Exhibition of 1851?",
+          "answer": "An international display in the Crystal Palace, London, showcasing machinery and manufactured goods — a symbol of industrial confidence.",
+          "sources": [
+            { "label": "V&A — Great Exhibition", "kind": "reference", "url": "https://www.vam.ac.uk/" }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q-ind-6",
+          "type": "mcq",
+          "prompt": "Which disease did John Snow link to contaminated water in 1854?",
+          "options": ["Cholera", "Tuberculosis", "Smallpox", "Influenza"],
+          "answerIndex": 0,
+          "cardId": "c-ind-cholera"
+        },
+        {
+          "id": "q-ind-7",
+          "type": "short",
+          "prompt": "Which 1856 process made cheap steel possible?",
+          "acceptedAnswers": ["bessemer", "bessemer process"],
+          "cardId": "c-ind-bessemer"
+        },
+        {
+          "id": "q-ind-8",
+          "type": "mcq",
+          "prompt": "The Public Health Act of 1848 mainly…",
+          "options": [
+            "Allowed local boards to improve sanitation",
+            "Banned all factories",
+            "Introduced free hospitals",
+            "Created the National Health Service"
+          ],
+          "answerIndex": 0,
+          "cardId": "c-ind-publichealth"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "i-ind-coal-wages",
+      "topicId": "why-britain",
+      "text": "Britain did not industrialise because its inventors were cleverer. It did so because coal was cheap and wages were high enough to make machines pay.",
+      "detail": "Expensive labour made labour-saving devices worth building; nearby coal made the power to run them cheap.",
+      "source": "Reading: Coal, capital and colonies"
+    },
+    {
+      "id": "i-ind-enclosure",
+      "topicId": "why-britain",
+      "text": "Enclosure raised farm output and loosened ties to the land at the same time. The countryside fed the cities and supplied the workers for them.",
+      "source": "Reading: Enclosure and the countryside"
+    },
+    {
+      "id": "i-ind-empire",
+      "topicId": "why-britain",
+      "text": "The first factories ran on colonial cotton and sold to colonial markets. Empire and slavery were inside the ledgers, not beside them.",
+      "source": "Reading: Coal, capital and colonies"
+    },
+    {
+      "id": "i-ind-artisans",
+      "topicId": "why-britain",
+      "text": "The Industrial Revolution was engineered mostly by artisans, not scientists. Practical mechanics and patents drove the incremental improvements.",
+      "source": "Reading: Craftsmen, patents and practical science"
+    },
+    {
+      "id": "i-ind-watt-condenser",
+      "topicId": "steam-and-factories",
+      "text": "Watt’s engine saved fuel by never heating and cooling the same cylinder twice. A separate condenser turned steam power from a mine pump into a factory prime mover.",
+      "source": "Reading: Steam power, from pumps to factories"
+    },
+    {
+      "id": "i-ind-factory-act-1833",
+      "topicId": "steam-and-factories",
+      "text": "The 1833 Factory Act banned under-9s from textile mills, capped 9–13 year olds at eight hours and created paid inspectors. Enforcement was the real novelty.",
+      "source": "Reading: Factory Acts and the limits of reform"
+    },
+    {
+      "id": "i-ind-living-standards",
+      "topicId": "steam-and-factories",
+      "text": "Whether industrialisation raised living standards is still argued over. Wage, price and mortality data point in different directions and vary by region.",
+      "source": "Reading: Factory Acts and the limits of reform"
+    },
+    {
+      "id": "i-ind-snow-pump",
+      "topicId": "railways-cities-reform",
+      "text": "John Snow traced the 1854 Broad Street outbreak to one water pump by mapping deaths house by house — a founding moment of epidemiology.",
+      "source": "Reading: Cholera, drains and the sanitary idea"
+    },
+    {
+      "id": "i-ind-public-health-1848",
+      "topicId": "railways-cities-reform",
+      "text": "The 1848 Public Health Act was cautious on purpose: it created a central board and let towns choose to act. Cholera did the persuading; the Act only permitted.",
+      "source": "Reading: Cholera, drains and the sanitary idea"
+    }
+  ],
+  "events": [
+    {
+      "id": "darby-coke",
+      "title": "Darby smelts iron with coke",
+      "year": 1709,
+      "summary": "Abraham Darby's Coalbrookdale furnace uses coke instead of charcoal, opening the way to cheaper iron at scale.",
+      "causes": [],
+      "sources": [
+        { "label": "Science Museum — iron and steel", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "spinning-jenny",
+      "title": "Hargreaves builds the spinning jenny",
+      "year": 1764,
+      "dateLabel": "c. 1764",
+      "summary": "A hand-powered frame spins several threads at once, multiplying output per worker and pushing cotton production toward factories.",
+      "causes": [],
+      "sources": [
+        { "label": "Science Museum — cotton industry", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "watt-condenser",
+      "title": "Watt patents the separate condenser",
+      "year": 1769,
+      "summary": "Keeping the cylinder hot while condensing steam separately makes steam engines far more efficient, and cheap iron and coal make them worth building.",
+      "causes": ["darby-coke"],
+      "certainty": "debated",
+      "sources": [
+        { "label": "Science Museum — steam power", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "factory-system",
+      "title": "The factory system takes shape",
+      "year": 1780,
+      "dateLabel": "c. 1780s",
+      "summary": "Water- and steam-powered mills concentrate workers under one roof, with fixed hours, supervision and new forms of discipline.",
+      "causes": ["spinning-jenny", "watt-condenser"],
+      "sources": [
+        { "label": "National Archives (UK)", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+      ]
+    },
+    {
+      "id": "urban-growth",
+      "title": "British towns grow rapidly",
+      "year": 1801,
+      "dateLabel": "1801–1851",
+      "summary": "Census after census records fast urban growth, as migrants move from countryside to mill towns and ports.",
+      "causes": ["factory-system"],
+      "sources": [
+        { "label": "Office for National Statistics — census history", "kind": "reference", "url": "https://www.ons.gov.uk/" }
+      ]
+    },
+    {
+      "id": "liverpool-manchester",
+      "title": "Liverpool–Manchester Railway opens",
+      "year": 1830,
+      "summary": "The first inter-city line to use steam locomotives for passengers and freight shows that railways can be a general transport system.",
+      "causes": ["watt-condenser", "factory-system"],
+      "sources": [
+        { "label": "National Railway Museum", "kind": "reference", "url": "https://www.railwaymuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "cholera-1832",
+      "title": "Cholera reaches Britain",
+      "year": 1831,
+      "dateLabel": "1831–32",
+      "summary": "The first cholera epidemic kills tens of thousands and exposes how shared water supplies spread disease in growing towns.",
+      "causes": ["urban-growth"],
+      "sources": [
+        { "label": "UK Parliament — public health", "kind": "reference", "url": "https://www.parliament.uk/" }
+      ]
+    },
+    {
+      "id": "factory-act-1833",
+      "title": "The Factory Act regulates child labour",
+      "year": 1833,
+      "summary": "Parliament bans under-9s from textile mills, caps hours for young children and creates paid inspectors.",
+      "causes": ["factory-system"],
+      "sources": [
+        { "label": "Parliament (UK) — 1833 Factory Act", "kind": "reference", "url": "https://www.parliament.uk/" }
+      ]
+    },
+    {
+      "id": "sanitary-report",
+      "title": "Chadwick's Sanitary Report",
+      "year": 1842,
+      "summary": "Edwin Chadwick documents overcrowding, bad water and disease, arguing that sanitary engineering would pay for itself.",
+      "causes": ["cholera-1832", "urban-growth"],
+      "sources": [
+        { "label": "National Archives (UK)", "kind": "reference", "url": "https://www.nationalarchives.gov.uk/" }
+      ]
+    },
+    {
+      "id": "public-health-act-1848",
+      "title": "Public Health Act",
+      "year": 1848,
+      "summary": "A central health board is created and local boards may manage water, sewers and streets — permissive powers, unevenly taken up.",
+      "causes": ["sanitary-report", "cholera-1832"],
+      "sources": [
+        { "label": "UK Parliament — public health", "kind": "reference", "url": "https://www.parliament.uk/" }
+      ]
+    },
+    {
+      "id": "great-exhibition",
+      "title": "The Great Exhibition",
+      "year": 1851,
+      "summary": "The Crystal Palace displays machinery and goods from around the world, a confident showcase of industry and empire.",
+      "causes": ["liverpool-manchester", "factory-system"],
+      "certainty": "debated",
+      "sources": [
+        { "label": "V&A — Great Exhibition", "kind": "reference", "url": "https://www.vam.ac.uk/" }
+      ]
+    },
+    {
+      "id": "snow-cholera",
+      "title": "John Snow maps the Broad Street outbreak",
+      "year": 1854,
+      "summary": "Snow links cholera cases to a single water pump, supporting the waterborne theory against miasma explanations.",
+      "causes": ["urban-growth", "cholera-1832"],
+      "sources": [
+        { "label": "Science Museum — John Snow", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "bessemer",
+      "title": "Bessemer's steel process",
+      "year": 1856,
+      "summary": "Blowing air through molten iron removes impurities, making steel cheap enough for rails, ships and construction.",
+      "causes": ["liverpool-manchester"],
+      "sources": [
+        { "label": "Science Museum — steel", "kind": "reference", "url": "https://www.sciencemuseum.org.uk/" }
+      ]
+    },
+    {
+      "id": "metropolitan-railway",
+      "title": "London's first underground railway opens",
+      "year": 1863,
+      "summary": "The Metropolitan Railway links Paddington and Farringdon, starting underground commuting in the world's largest city.",
+      "causes": ["liverpool-manchester", "urban-growth"],
+      "sources": [
+        { "label": "London Transport Museum", "kind": "reference", "url": "https://www.ltmuseum.co.uk/" }
+      ]
+    }
+  ]
+}

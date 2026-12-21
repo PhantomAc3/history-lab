@@ -351,6 +351,9 @@ so nothing is fetched from a CDN.
 
 ## Deployment
 
+**Live site: <https://phantomac3.github.io/history-lab/>** (GitHub Pages, built from the
+`gh-pages` branch of [PhantomAc3/history-lab](https://github.com/PhantomAc3/history-lab)).
+
 The build is fully static. `vite.config.ts` uses `base: './'` and the app uses `HashRouter`, so
 `dist/` works from any sub-path (GitHub Pages project sites, a USB stick, an intranet folder) or
 via `file://` preview with a simple static server.
@@ -359,3 +362,8 @@ via `file://` preview with a simple static server.
 npm run build
 # upload the contents of dist/ to any static host
 ```
+
+To update the live site after changing content or code, rebuild and push the new `dist/` to the
+`gh-pages` branch (a GitHub Actions workflow for automatic deploys is included locally in
+`.github/workflows/deploy.yml`; it needs a GitHub token with the `workflow` scope before it can be
+pushed).

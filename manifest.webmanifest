@@ -1,0 +1,18 @@
+{
+  "name": "History Lab",
+  "short_name": "History Lab",
+  "description": "Offline-first history study: eras, timelines, active recall and spaced repetition.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0E13",
+  "theme_color": "#0B0E13",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

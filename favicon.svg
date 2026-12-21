@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="History Lab">
+  <rect width="64" height="64" rx="14" fill="#11161D" />
+  <path d="M32 11c-8 0-13 5-13 11 0 7 7 9 7 15 0 3-2 5-5 6h22c-3-1-5-3-5-6 0-6 7-8 7-15 0-6-5-11-13-11Z" fill="none" stroke="#D4954A" stroke-width="3" stroke-linejoin="round" />
+  <path d="M20 47h24" stroke="#7FB3A2" stroke-width="3" stroke-linecap="round" />
+  <circle cx="32" cy="22" r="3" fill="#D4954A" />
+</svg>
